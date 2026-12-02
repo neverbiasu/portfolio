@@ -70,6 +70,21 @@
       "size": 46030
     },
     {
+      "name": "IELTSDuck",
+      "description": null,
+      "html_url": "https://github.com/neverbiasu/IELTSDuck",
+      "stargazers_count": 31,
+      "forks_count": 3,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "updated_at": "2026-12-01T19:24:33Z",
+      "created_at": "2024-03-25T13:25:55Z",
+      "homepage": null,
+      "license": "Apache-2.0",
+      "open_issues_count": 0,
+      "size": 26180
+    },
+    {
       "name": "Awesome-Portrait-Style-Transfer",
       "description": "A curated collection of papers on portrait style transfer",
       "html_url": "https://github.com/neverbiasu/Awesome-Portrait-Style-Transfer",
@@ -94,21 +109,6 @@
       "license": "Apache-2.0",
       "open_issues_count": 0,
       "size": 1594
-    },
-    {
-      "name": "IELTSDuck",
-      "description": null,
-      "html_url": "https://github.com/neverbiasu/IELTSDuck",
-      "stargazers_count": 30,
-      "forks_count": 3,
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "updated_at": "2026-08-29T15:27:48Z",
-      "created_at": "2024-03-25T13:25:55Z",
-      "homepage": null,
-      "license": "Apache-2.0",
-      "open_issues_count": 0,
-      "size": 26180
     },
     {
       "name": "ComfyUI-Image-Captioner",
@@ -240,6 +240,21 @@
       "size": 899
     },
     {
+      "name": "Awesome-Video-Downloader",
+      "description": "Embark on an effortless video downloading journey with Awesome-Video-Downloader. This useful tool facilitates seamless downloads of watermark-free videos from an array of online platforms and apps directly via in-app or web links. But that's not all! It also empowers users to fetch captivating thumbnails from various videos.",
+      "html_url": "https://github.com/neverbiasu/Awesome-Video-Downloader",
+      "stargazers_count": 6,
+      "forks_count": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-12-01T19:24:28Z",
+      "created_at": "2023-10-29T15:36:43Z",
+      "homepage": null,
+      "license": "MIT",
+      "open_issues_count": 1,
+      "size": 1009
+    },
+    {
       "name": "hf-mirror-hub",
       "description": "一个从 Hugging Face 镜像站点快速下载模型和数据集的命令行工具。",
       "html_url": "https://github.com/neverbiasu/hf-mirror-hub",
@@ -262,21 +277,6 @@
       "license": "MIT",
       "open_issues_count": 3,
       "size": 22
-    },
-    {
-      "name": "Awesome-Video-Downloader",
-      "description": "Embark on an effortless video downloading journey with Awesome-Video-Downloader. This useful tool facilitates seamless downloads of watermark-free videos from an array of online platforms and apps directly via in-app or web links. But that's not all! It also empowers users to fetch captivating thumbnails from various videos.",
-      "html_url": "https://github.com/neverbiasu/Awesome-Video-Downloader",
-      "stargazers_count": 5,
-      "forks_count": 0,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-05-24T12:01:05Z",
-      "created_at": "2023-10-29T15:36:43Z",
-      "homepage": null,
-      "license": "MIT",
-      "open_issues_count": 1,
-      "size": 1009
     },
     {
       "name": "ComfyUI-ChatTTS",
@@ -326,6 +326,21 @@
       "license": null,
       "open_issues_count": 1,
       "size": 1
+    },
+    {
+      "name": "purelkman",
+      "description": "A game which shows the path of AI monster and player, based on Phaser3.",
+      "html_url": "https://github.com/neverbiasu/purelkman",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-12-01T19:24:29Z",
+      "created_at": "2023-12-28T07:59:47Z",
+      "homepage": "https://purelkman.vercel.app",
+      "license": null,
+      "open_issues_count": 2,
+      "size": 25649
     },
     {
       "name": "ComfyUI-ModelScope",
@@ -399,21 +414,6 @@
       "license": "MIT",
       "open_issues_count": 1,
       "size": 485
-    },
-    {
-      "name": "purelkman",
-      "description": "A game which shows the path of AI monster and player, based on Phaser3.",
-      "html_url": "https://github.com/neverbiasu/purelkman",
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-01-02T17:25:54Z",
-      "created_at": "2023-12-28T07:59:47Z",
-      "homepage": "https://purelkman.vercel.app",
-      "license": null,
-      "open_issues_count": 2,
-      "size": 25649
     },
     {
       "name": "zotero-addon-template",
@@ -499,7 +499,7 @@
       "homepage": "https://modelscope.cn/studios/ModelE/Top-LoRAs",
       "license": null,
       "open_issues_count": 0,
-      "size": 210283
+      "size": 210301
     },
     {
       "name": "portfolio",
@@ -514,7 +514,7 @@
       "homepage": "https://neverbiasu.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 37849
+      "size": 37850
     },
     {
       "name": "calabiyau-data-vis",
@@ -529,7 +529,7 @@
       "homepage": "https://calabiyau-data-vis.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 792
+      "size": 794
     },
     {
       "name": "neverbiasu",
@@ -857,5 +857,5 @@
     }
   ],
   "wakatime": null,
-  "last_updated": "2026-12-01T12:26:32.910Z"
+  "last_updated": "2026-12-02T18:38:44.458Z"
 }
