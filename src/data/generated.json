@@ -393,7 +393,7 @@
       "homepage": "",
       "license": "MIT",
       "open_issues_count": 0,
-      "size": 1110
+      "size": 2313
     },
     {
       "name": "civitai-dl",
@@ -499,7 +499,7 @@
       "homepage": "https://modelscope.cn/studios/ModelE/Top-LoRAs",
       "license": null,
       "open_issues_count": 0,
-      "size": 210338
+      "size": 210356
     },
     {
       "name": "portfolio",
@@ -514,7 +514,7 @@
       "homepage": "https://neverbiasu.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 37853
+      "size": 37854
     },
     {
       "name": "calabiyau-data-vis",
@@ -529,7 +529,7 @@
       "homepage": "https://calabiyau-data-vis.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 794
+      "size": 795
     },
     {
       "name": "neverbiasu",
@@ -559,7 +559,7 @@
       "homepage": null,
       "license": "MIT",
       "open_issues_count": 0,
-      "size": 49
+      "size": 51
     },
     {
       "name": "Portrait-Style-Transfer-Survey",
@@ -857,5 +857,5 @@
     }
   ],
   "wakatime": null,
-  "last_updated": "2026-12-04T11:44:06.432Z"
+  "last_updated": "2026-12-05T04:48:44.777Z"
 }
