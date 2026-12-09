@@ -111,6 +111,37 @@
       "size": 1594
     },
     {
+      "name": "awesome-research-skills",
+      "description": "Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 156 skills curated one directory at a time, covering literature review, study design, experiments, statistics, figures, writing, and peer review. English, 中文, 日本語, 한국어.",
+      "html_url": "https://github.com/neverbiasu/awesome-research-skills",
+      "stargazers_count": 29,
+      "forks_count": 8,
+      "language": "Python",
+      "topics": [
+        "academic",
+        "academic-project",
+        "academic-research",
+        "academic-writing",
+        "agent-skills",
+        "ai-for-science",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "research",
+        "research-skills",
+        "research-tools",
+        "skills"
+      ],
+      "updated_at": "2026-12-08T17:29:05Z",
+      "created_at": "2026-08-01T21:49:49Z",
+      "homepage": "",
+      "license": "CC0-1.0",
+      "open_issues_count": 3,
+      "size": 1000
+    },
+    {
       "name": "ComfyUI-Image-Captioner",
       "description": "A ComfyUI extension for generating captions of images.",
       "html_url": "https://github.com/neverbiasu/ComfyUI-Image-Captioner",
@@ -148,37 +179,6 @@
       "license": "MIT",
       "open_issues_count": 4,
       "size": 16525
-    },
-    {
-      "name": "awesome-research-skills",
-      "description": "Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 156 skills curated one directory at a time, covering literature review, study design, experiments, statistics, figures, writing, and peer review. English, 中文, 日本語, 한국어.",
-      "html_url": "https://github.com/neverbiasu/awesome-research-skills",
-      "stargazers_count": 27,
-      "forks_count": 8,
-      "language": "Python",
-      "topics": [
-        "academic",
-        "academic-project",
-        "academic-research",
-        "academic-writing",
-        "agent-skills",
-        "ai-for-science",
-        "awesome",
-        "awesome-list",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "research",
-        "research-skills",
-        "research-tools",
-        "skills"
-      ],
-      "updated_at": "2026-12-07T10:06:31Z",
-      "created_at": "2026-08-01T21:49:49Z",
-      "homepage": "",
-      "license": "CC0-1.0",
-      "open_issues_count": 3,
-      "size": 1000
     },
     {
       "name": "ComfyUI-StyleShot",
@@ -499,7 +499,7 @@
       "homepage": "https://modelscope.cn/studios/ModelE/Top-LoRAs",
       "license": null,
       "open_issues_count": 0,
-      "size": 210411
+      "size": 210430
     },
     {
       "name": "portfolio",
@@ -514,7 +514,7 @@
       "homepage": "https://neverbiasu.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 37858
+      "size": 37859
     },
     {
       "name": "calabiyau-data-vis",
@@ -857,5 +857,5 @@
     }
   ],
   "wakatime": null,
-  "last_updated": "2026-12-08T08:43:31.165Z"
+  "last_updated": "2026-12-09T08:03:58.175Z"
 }
