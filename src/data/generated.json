@@ -115,7 +115,7 @@
       "description": "Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 156 skills curated one directory at a time, covering literature review, study design, experiments, statistics, figures, writing, and peer review. English, 中文, 日本語, 한국어.",
       "html_url": "https://github.com/neverbiasu/awesome-research-skills",
       "stargazers_count": 29,
-      "forks_count": 8,
+      "forks_count": 9,
       "language": "Python",
       "topics": [
         "academic",
@@ -499,7 +499,7 @@
       "homepage": "https://modelscope.cn/studios/ModelE/Top-LoRAs",
       "license": null,
       "open_issues_count": 0,
-      "size": 210430
+      "size": 210449
     },
     {
       "name": "portfolio",
@@ -514,7 +514,7 @@
       "homepage": "https://neverbiasu.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 37859
+      "size": 37860
     },
     {
       "name": "calabiyau-data-vis",
@@ -857,5 +857,5 @@
     }
   ],
   "wakatime": null,
-  "last_updated": "2026-12-09T08:03:58.175Z"
+  "last_updated": "2026-12-10T11:38:51.695Z"
 }
