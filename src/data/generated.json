@@ -44,7 +44,7 @@
       "description": null,
       "html_url": "https://github.com/neverbiasu/awesome-gemini-prompts",
       "stargazers_count": 118,
-      "forks_count": 20,
+      "forks_count": 19,
       "language": "TypeScript",
       "topics": [],
       "updated_at": "2026-12-01T07:08:44Z",
@@ -74,7 +74,7 @@
       "description": "Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 156 skills curated one directory at a time, covering literature review, study design, experiments, statistics, figures, writing, and peer review. English, 中文, 日本語, 한국어.",
       "html_url": "https://github.com/neverbiasu/awesome-research-skills",
       "stargazers_count": 33,
-      "forks_count": 10,
+      "forks_count": 11,
       "language": "Python",
       "topics": [
         "academic",
@@ -97,7 +97,7 @@
       "created_at": "2026-08-01T21:49:49Z",
       "homepage": "",
       "license": "CC0-1.0",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "size": 1467
     },
     {
@@ -279,6 +279,21 @@
       "size": 22
     },
     {
+      "name": "ComfyUI-ModelScope",
+      "description": null,
+      "html_url": "https://github.com/neverbiasu/ComfyUI-ModelScope",
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-17T01:34:07Z",
+      "created_at": "2025-09-05T16:19:57Z",
+      "homepage": null,
+      "license": null,
+      "open_issues_count": 1,
+      "size": 1235
+    },
+    {
       "name": "ComfyUI-ChatTTS",
       "description": "A ComfyUI extension for ChatTTS",
       "html_url": "https://github.com/neverbiasu/ComfyUI-ChatTTS",
@@ -341,21 +356,6 @@
       "license": null,
       "open_issues_count": 2,
       "size": 25649
-    },
-    {
-      "name": "ComfyUI-ModelScope",
-      "description": null,
-      "html_url": "https://github.com/neverbiasu/ComfyUI-ModelScope",
-      "stargazers_count": 3,
-      "forks_count": 1,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-11-01T00:20:43Z",
-      "created_at": "2025-09-05T16:19:57Z",
-      "homepage": null,
-      "license": null,
-      "open_issues_count": 1,
-      "size": 1235
     },
     {
       "name": "ComfyUI-Midware",
@@ -499,7 +499,7 @@
       "homepage": "https://modelscope.cn/studios/ModelE/Top-LoRAs",
       "license": null,
       "open_issues_count": 0,
-      "size": 211551
+      "size": 211569
     },
     {
       "name": "portfolio",
@@ -514,7 +514,7 @@
       "homepage": "https://neverbiasu.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 37868
+      "size": 37869
     },
     {
       "name": "calabiyau-data-vis",
@@ -529,7 +529,7 @@
       "homepage": "https://calabiyau-data-vis.vercel.app",
       "license": null,
       "open_issues_count": 0,
-      "size": 799
+      "size": 800
     },
     {
       "name": "neverbiasu",
@@ -857,5 +857,5 @@
     }
   ],
   "wakatime": null,
-  "last_updated": "2026-12-16T10:22:06.757Z"
+  "last_updated": "2026-12-17T03:36:01.264Z"
 }
